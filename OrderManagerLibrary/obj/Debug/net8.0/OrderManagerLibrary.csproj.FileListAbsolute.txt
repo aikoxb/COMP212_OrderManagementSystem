@@ -1,0 +1,14 @@
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\obj\Debug\net8.0\OrderManagerLibrary.csproj.AssemblyReference.cache
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\obj\Debug\net8.0\OrderManagerLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\obj\Debug\net8.0\OrderManagerLibrary.AssemblyInfoInputs.cache
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\obj\Debug\net8.0\OrderManagerLibrary.AssemblyInfo.cs
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\obj\Debug\net8.0\OrderManagerLibrary.csproj.CoreCompileInputs.cache
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\bin\Debug\net8.0\OrderManagerLibrary.deps.json
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\bin\Debug\net8.0\OrderManagerLibrary.runtimeconfig.json
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\bin\Debug\net8.0\OrderManagerLibrary.dll
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\bin\Debug\net8.0\OrderManagerLibrary.pdb
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\obj\Debug\net8.0\OrderManagerLibrary.dll
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\obj\Debug\net8.0\refint\OrderManagerLibrary.dll
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\obj\Debug\net8.0\OrderManagerLibrary.pdb
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\obj\Debug\net8.0\OrderManagerLibrary.genruntimeconfig.cache
+C:\Users\xxqui\Documents\COMP212_S25_Prog3\Assignments\301435476(bislig)_lab#4\OrderManagerLibrary\obj\Debug\net8.0\ref\OrderManagerLibrary.dll

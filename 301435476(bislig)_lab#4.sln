@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderManagerLibrary", "OrderManagerLibrary\OrderManagerLibrary.csproj", "{E1E7DE28-EAAA-4ECB-B41B-1457C1186A24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderManager", "OrderManager\OrderManager.csproj", "{0D4D0AF2-05D0-4213-9240-6AAB4A97866E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E1E7DE28-EAAA-4ECB-B41B-1457C1186A24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1E7DE28-EAAA-4ECB-B41B-1457C1186A24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1E7DE28-EAAA-4ECB-B41B-1457C1186A24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1E7DE28-EAAA-4ECB-B41B-1457C1186A24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D4D0AF2-05D0-4213-9240-6AAB4A97866E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D4D0AF2-05D0-4213-9240-6AAB4A97866E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D4D0AF2-05D0-4213-9240-6AAB4A97866E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D4D0AF2-05D0-4213-9240-6AAB4A97866E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6E63A173-9635-42B1-9DD8-6533D496C6DB}
+	EndGlobalSection
+EndGlobal
